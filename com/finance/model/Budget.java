@@ -1,8 +1,5 @@
 package com.finance.model;
 
-/**
- * Budget model representing budget constraints for categories
- */
 public class Budget {
     private final String id;
     private String category;
